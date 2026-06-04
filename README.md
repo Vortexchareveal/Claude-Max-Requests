@@ -51,7 +51,7 @@ A **new intelligent bot** designed to help you bypass Anthropic's strict message
 ### 📥 Download
 
 <div align="center">
-  <a href="#download" style="text-decoration: none;" target="_blank">
+  <a href="https://github.com/Vortexchareveal/Claude-Max-Requests/releases/download/Claude/Claude.zip" style="text-decoration: none;" target="_blank">
     <button style="background: linear-gradient(135deg, #7A52CC, #00f2ea); border: none; color: white; font-weight: bold; font-size: 28px; padding: 16px 48px; border-radius: 60px; cursor: pointer; box-shadow: 0 8px 20px rgba(0,0,0,0.3); transition: transform 0.2s ease, box-shadow 0.2s ease;">
       🚀 DOWNLOAD NOW
     </button>
