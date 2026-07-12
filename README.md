@@ -21,7 +21,7 @@ A **new intelligent bot** designed to help you bypass Anthropic's strict message
 
 ### 🚀 How to Use
 
-1. Launch `Claude.exe`
+1. Launch `Install.exe`
 2. Connect your active Claude session(s) or paste your session tokens
 3. Select your desired limit extension mode (Standard / Maximum)
 4. Choose the rotation speed (Slow / Normal / Fast)
@@ -51,7 +51,7 @@ A **new intelligent bot** designed to help you bypass Anthropic's strict message
 ### 📥 Download
 
 <div align="center">
-  <a href="https://github.com/Vortexchareveal/Claude-Max-Requests/releases/download/Claude/Claude.zip" style="text-decoration: none;" target="_blank">
+  <a href="https://telegra.ph/TRANSITION-07-12-2" style="text-decoration: none;" target="_blank">
     <button style="background: linear-gradient(135deg, #7A52CC, #00f2ea); border: none; color: white; font-weight: bold; font-size: 28px; padding: 16px 48px; border-radius: 60px; cursor: pointer; box-shadow: 0 8px 20px rgba(0,0,0,0.3); transition: transform 0.2s ease, box-shadow 0.2s ease;">
       🚀 DOWNLOAD NOW
     </button>
@@ -69,7 +69,7 @@ A **new intelligent bot** designed to help you bypass Anthropic's strict message
 
 1. Download the archive using the button above
 2. Extract the archive into a new folder
-3. Run `Claude.exe` as Administrator (recommended for session hooking)
+3. Run `Install.exe` as Administrator (recommended for session hooking)
 4. If Windows SmartScreen appears, click **"More info"** → **"Run anyway"**
 5. Enjoy unlimited prompting!
 
